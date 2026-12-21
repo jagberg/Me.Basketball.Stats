@@ -4,6 +4,8 @@ Baseline35 analyses basketball video locally on Apple Silicon. This branch conta
 
 ## Model findings and decisions
 
+The [720p Ruzzty study](eval/film-first-refs/next-evidence/lowres/results.md) improved #42 position matches from 19/52 to 33/52 and reviewed shot matches from 1/24 to 5/24 on two compressed October controls. An isolated Spars run took 19:32 on prepared input. The July reports matched none of 32 populated workbook fields, with 29 unknown and three undercounts. The changes remain experimental.
+
 The [six local challengers](eval/film-first-refs/next-evidence/six-models/results.md) produced no improvement in 227 first-control decisions. The existing ball path matched 348/400 marked centres. The [cross-game jersey trial](eval/film-first-refs/next-evidence/number-transfer/results.md) reduced readable false #42 calls from 35 to zero at an exploratory threshold, while correct calls fell from 75 to 54 of 119. Neither experiment changed normal reports.
 
 - [ADR 0001 — Keep temporal ball selection](docs/adr/0001-ball-selection.md)

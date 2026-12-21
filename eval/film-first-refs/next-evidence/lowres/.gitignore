@@ -1,0 +1,6 @@
+*.npz
+*.log
+*.json
+__pycache__/
+*.pt
+*.jsonl
