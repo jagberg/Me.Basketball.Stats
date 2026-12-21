@@ -1,0 +1,11 @@
+/vendor/
+/damo/
+/rtm/
+/rf/
+/yolox/
+/jersey/
+/digits/
+*.log
+*.txt
+*.json
+*.orig

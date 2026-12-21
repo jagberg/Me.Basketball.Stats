@@ -1,1 +1,12 @@
 # Me.Basketball.Stats
+
+Baseline35 analyses basketball video locally on Apple Silicon. This branch contains research snapshots. The full Mac app, private caches, weights and footage are separate. Replay commands require the matching local development checkout.
+
+## Model findings and decisions
+
+The [six local challengers](eval/film-first-refs/next-evidence/six-models/results.md) produced no improvement in 227 first-control decisions. The existing ball path matched 348/400 marked centres. The [cross-game jersey trial](eval/film-first-refs/next-evidence/number-transfer/results.md) reduced readable false #42 calls from 35 to zero at an exploratory threshold, while correct calls fell from 75 to 54 of 119. Neither experiment changed normal reports.
+
+- [ADR 0001 — Keep temporal ball selection](docs/adr/0001-ball-selection.md)
+- [ADR 0002 — Separate jersey training from attribution](docs/adr/0002-jersey-training.md)
+
+The saved four-game development rubric remains 8.75/10 for stats and 7/10 for the product. The protected replay matched all 24 reviewed Maccabi shot outcomes and FT/FG classes. Full-game recall and independent accuracy remain unknown.

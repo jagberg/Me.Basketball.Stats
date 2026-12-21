@@ -1,0 +1,9 @@
+# Six downloaded models
+
+Run local tests only. Pin the six original HF revisions and check downloads against metadata. Freeze the 400 previously marked frame IDs as an evaluation schedule with coordinates omitted. Include the automatic sparse 21-frame post-contact intervals with no labels. Use wide crops at the original times. Score directly measured ball centres within 12 px, wrong and missing separately, at confidence .30 and .10. Test agreement at 12 px and filling missing centres only. Do not replace the primary model on a coverage gain with more wrong centres. Score the 39 first recipients and five loose encounters on guarded fills. Evaluate #42 on frozen 576 Ruzzty patches at the marked locations and the #35 transfer where legibility permits. Keep unknowns separate. No named credit. No changes to the app or sealed evaluation.
+
+Compare JerseyNet as an additional location filter on the pre-existing light-kit reader at .95 using a fixed .30 location threshold and .10/.50 sensitivity. Require no loss on either game before considering it. Check single-frame anchor weights from the temporal model author as a control. Film evaluations use established local splits only. Maccabi crops are diagnostic because number visibility was not judged.
+
+## Detector consensus
+
+After YOLOX and RTMDet both failed to improve the guarded selection, try agreement on missing centres only. At .30 or higher require two detectors from different model families within 8 px. Count RF Nano and the existing RF as one family. Reject competing modes. Retain the observed centre with higher confidence as a deterministic tie-break. Separately test confirmation by the existing wide RF and one CNN. Do not infer unmeasured coordinates. Score all 400 marks, all 54 sparse windows and compare all 227 decisions. Freeze this rule before judging DAMO and RF Nano. No shipping change without more recipient matches or improved loose handling and no known regressions.
