@@ -1,0 +1,3 @@
+N credits 22 true 26 matched 22 wrong-detail 0 missed 4 extra 0 bench 0 cells 5/10 {'fg%': {'n': 10, 'extra': 0, 'wrong': 0, 'missed': 1}, 'ft%': {'n': 6, 'extra': 0, 'wrong': 0, 'missed': 1}, 'dreb': {'n': 5, 'extra': 0, 'wrong': 0, 'missed': 1}, 'tov': {'n': 3, 'extra': 0, 'wrong': 0, 'missed': 1}}
+Q credits  9 true 22 matched  9 wrong-detail 0 missed 13 extra 0 bench 0 cells 2/10 {'fg%': {'n': 11, 'extra': 0, 'wrong': 0, 'missed': 7}, 'ft%': {'n': 2, 'extra': 0, 'wrong': 0, 'missed': 1}, 'oreb': {'n': 2, 'extra': 0, 'wrong': 0, 'missed': 2}, 'dreb': {'n': 3, 'extra': 0, 'wrong': 0, 'missed': 1}, 'tov': {'n': 2, 'extra': 0, 'wrong': 0, 'missed': 1}, 'blk': {'n': 1, 'extra': 0, 'wrong': 0, 'missed': 1}}
+ALL true 48 correct 31 recall 0.646 precision 1.000 F1 0.785
