@@ -12,3 +12,12 @@ The [six local challengers](eval/film-first-refs/next-evidence/six-models/result
 - [ADR 0002 — Separate jersey training from attribution](docs/adr/0002-jersey-training.md)
 
 The saved four-game development rubric remains 8.75/10 for stats and 7/10 for the product. The protected replay matched all 24 reviewed Maccabi shot outcomes and FT/FG classes. Full-game recall and independent accuracy remain unknown.
+
+That 8.75 holds only on the exact frames the rules were written on. In the [frame-shift test](eval/film-first-refs/frame-shift/results.md), starting the same four films two frames later cut matches from 80 to 49 of 81 and the score to 3.75, although every source pixel was unchanged. A control that realigned the Ruzzty sampling recovered all 36 plays in two games. [Replays of the first shot look](eval/film-first-refs/frame-shift/first-look/results.md) suggest it needs more pictures, not looser rules.
+
+## Opt-in entries
+
+- [Player check](eval/film-first-refs/presence/results.md). Reports "not confirmed" with every stat null when #42 is not found. Its cutoff is supported by development games only. It follows a [game the player missed](eval/film-first-refs/unseen-absence/results.md), where the build credited nothing but tracked a team-mate.
+- [Tolerant intake](eval/film-first-refs/intake/results.md). Accepts a 1080p Ruzzty film with up to two stray camera frames.
+
+Run logs, films and caches named in these notes stay local.
