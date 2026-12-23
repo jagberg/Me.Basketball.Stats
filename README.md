@@ -20,4 +20,8 @@ That 8.75 holds only on the exact frames the rules were written on. In the [fram
 - [Player check](eval/film-first-refs/presence/results.md). Reports "not confirmed" with every stat null when #42 is not found. Its cutoff is supported by development games only. It follows a [game the player missed](eval/film-first-refs/unseen-absence/results.md), where the build credited nothing but tracked a team-mate.
 - [Tolerant intake](eval/film-first-refs/intake/results.md). Accepts a 1080p Ruzzty film with up to two stray camera frames.
 
-Run logs, films and caches named in these notes stay local.
+- [Dead-ball check](eval/film-first-refs/dead-ball/results.md). An optional step after the report asks whether the ball was already dead before each credited field goal. It needs a person or a cloud model to read stills; the app itself stays offline.
+
+With that check the unchanged scorer gives 9.00 instead of 8.75 on the four development films. The gain is one play, chosen knowing the answer, and two possible missed threes are not in the references; if both are real the figure is 8.00. On films shifted by a few frames the app alone scores 2.75 to 4.25, and the best version with cloud help 6.25. [Trials and failures](eval/film-first-refs/watch-clip/).
+
+A few one-off scripts and hash lists that hold local paths are not published. Run logs, films and caches named in these notes stay local.
