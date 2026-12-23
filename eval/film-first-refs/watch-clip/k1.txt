@@ -1,0 +1,10 @@
+Q 66 clips; letters {'A': 44, 'B': 15, 'C': 7} other first token 0
+  build  7/13 extra 0 missing [716.28, 979.8, 1525.08, 2259.1, 2496.24, 2541.3]
+  model  11/13 extra 27 missing [716.28, 979.8]
+  joined 11/13 extra 27 missing [716.28, 979.8]
+S 99 clips; letters {'A': 63, 'B': 23, 'C': 13} other first token 0
+  build  8/11 extra 0 missing [498.72, 1755.8, 1896]
+  model  11/11 extra 46 missing []
+  joined 11/11 extra 46 missing []
+ranking (chance a true shot outscores another moment) 0.876 23 v 142
+{'build': '15/24 extra 0', 'model': '22/24 extra 73', 'joined': '22/24 extra 73'}
