@@ -10,19 +10,23 @@ from whole import pipeline114 as p
 
 def finish(self,engine):
     self.series([91,92,94,95,96,99],engine)
+    # Stages 100 to 104 only follow the throws stage 99 schedules, and crash when it schedules none.
+    # The file guard keeps this process out of the stage folders, so a separate one looks.
+    code=subprocess.run([sys.executable,'-I','-B',str(F/'empty-throws/empty.py'),str(p.target(self.src,self.out,99)/'gates.json')],
+                        stdin=subprocess.DEVNULL).returncode
+    if code not in(0,3):raise RuntimeError('empty throw check failed')
+    throws=code==3
     with ThreadPoolExecutor(2,thread_name_prefix='possession')as pool:
         official=pool.submit(self.series,[105,106,107],engine)
-        # The packet needs the drive route, so wait for it before asking whether the throw list is empty.
-        official.result()
-        done=subprocess.run([sys.executable,'-I','-B',str(F/'empty-throws/empty.py'),str(self.src),str(self.out),
-                             str(self.out/'turnover-candidates.json')],stdin=subprocess.DEVNULL).returncode
-        if done==3:
+        if throws:
             self.series([100,101,102],engine)
             contest=pool.submit(self.series,[104],engine)
             self.series([103],engine)
             contest.result()
-            subprocess.run([sys.executable,'-I','-B',str(p.ROOT/'collect.py'),str(self.src),str(self.out)],stdin=subprocess.DEVNULL,check=True)
-        elif done:raise RuntimeError('empty throw check failed')
+        official.result()
+    assert len({x['name']for x in self.progress})==sum(len(x[1].split())for k,x in p.STAGES.items()if throws or not 100<=k<=104)
+    tail=[str(p.ROOT/'collect.py'),str(self.src),str(self.out)]if throws else[str(F/'empty-throws/empty.py'),str(self.src),str(self.out),str(self.out/'turnover-candidates.json')]
+    subprocess.run([sys.executable,'-I','-B',*tail],stdin=subprocess.DEVNULL,check=True)
     return dict(stages=sorted(self.progress,key=lambda x:x['start']),calls=sum(r['rf']for r in self.progress),
                 source=hashlib.sha256(Path(p.__file__).read_bytes()).hexdigest(),
                 peak_worker=max(r['peak']for r in self.progress))

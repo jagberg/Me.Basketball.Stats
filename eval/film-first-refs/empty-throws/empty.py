@@ -1,4 +1,4 @@
-"""Exit 3 if stage 100 has throws to check. Otherwise write the candidate file from the drive route alone."""
+"""Exit 3 if stage 100 has throws to check. Given only GATES.json, stop there. Otherwise write the candidate file from the drive route alone."""
 from pathlib import Path
 import json,sys
 F=Path(__file__).resolve().parent.parent
@@ -28,4 +28,5 @@ def main(src,out,dest):
 if __name__=='__main__':
     if sys.argv[1:]==['demo']:
         assert empty([])and empty([{'request':{}},{'request':{'lost':5}}])and not empty([{'request':{'turn':5}}]);print('ok')
+    elif len(sys.argv)==2:sys.exit(0 if empty(l.read(Path(sys.argv[1]))['plans']['main'])else 3)
     else:main(*[Path(p).resolve()for p in sys.argv[1:]])
