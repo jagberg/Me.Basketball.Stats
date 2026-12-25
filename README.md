@@ -24,4 +24,9 @@ That 8.75 holds only on the exact frames the rules were written on. In the [fram
 
 With that check the unchanged scorer gives 9.00 instead of 8.75 on the four development films. The gain is one play, chosen knowing the answer, and two possible missed threes are not in the references; if both are real the figure is 8.00. On films shifted by a few frames the app alone scores 2.75 to 4.25, and the best version with cloud help 6.25. [Trials and failures](eval/film-first-refs/watch-clip/).
 
+The one test on an unseen game failed. On [22 November](eval/film-first-refs/unseen-22nov/results.md) the locked version crashed. With the crash fixed it finished but followed the opposing team, for at most 3.0 of 10. The [crash fix](eval/film-first-refs/empty-throws/) is now in the normal Maccabi command; the team choice is not fixed. The 9.00 therefore has no support outside the four development films.
+
+- [Stat confidence, trial](eval/film-first-refs/confidence/results.md). Compares runs started a frame apart and lists clips worth a second look. The version fixed beforehand missed its marks; three extra runs look promising but are unproven.
+- [Gemini Helium on video, trial](eval/film-first-refs/helium-video/results.md). Found 9 of 10 checked plays with two false ones, which missed the mark.
+
 A few one-off scripts and hash lists that hold local paths are not published. Run logs, films and caches named in these notes stay local.
