@@ -1,0 +1,18 @@
+Watch three short videos in the current folder: a.mp4 (52 seconds), b.mp4 (46 seconds) and c.mp4 (20 seconds). They come from one amateur basketball game filmed from the sideline by one panning camera. There is no sound.
+
+Keep the box score of ONE player only: number 35 of the team in LIGHT BLUE shirts. He is the only player on the court wearing BLUE KNEE PADS. His opponents wear RED. Other light blue players look similar, so check the knee pads or number before giving him a play.
+
+Log every one of these by number 35, and nothing by anyone else:
+- fga: a field goal attempt (made true or false, value 2 or 3)
+- ft: a free throw attempt (made true or false)
+- oreb: he gets control of a rebound after a miss by his own team, himself included
+- dreb: he gets control of a rebound after a miss by the opponents
+- ast, tov, stl, blk
+
+A shot after the whistle has stopped play does not count. Look closely, frame by frame where needed, around every shot and rebound: several plays can happen within a few seconds. If you are unsure, still list the play but give it a low confidence. Do not invent plays.
+
+Open each whole video with your file reader at 5 FPS and high media resolution. If the reader gives you no pictures, stop and reply NO VIDEO.
+
+Do not run commands. Use only these videos. Do not open, list or search any other file or folder on this computer, and do not use the web.
+
+Reply with only one JSON object, no other text: {"plays":[{"clip":"a|b|c","t": seconds from the start of that video, with one decimal, "kind":"fga|ft|oreb|dreb|ast|tov|stl|blk","made":true|false|null,"value":2|3|null,"confidence":0-100,"why":"what you saw, short"}]}
