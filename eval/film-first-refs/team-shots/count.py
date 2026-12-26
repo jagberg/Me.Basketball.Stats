@@ -3,7 +3,7 @@ import json,sys
 from pathlib import Path
 import numpy as np
 BASE=Path.home()/'Movies/GloryLeague/Development/ruzzty/rim-watch'
-P=dict(above=-.35,near=.95,travel=.8,gap=1.6,net=9.,drop=.35)
+P=dict(above=-.05,near=1.25,travel=.5,gap=1.6,net=9.,drop=.35)
 
 def tracks(b,frame):
     """Link positions whose step fits a flying ball. b: picture, dx, dy, w, h, fill, contrast."""
